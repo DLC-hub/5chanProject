@@ -1,0 +1,15 @@
+{
+  "name": "5chan-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Адаптивный учебный форум с локальными интеграциями Ollama и ComfyUI",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "check": "node --check server.js && node --check public/app.js"
+  }
+}
